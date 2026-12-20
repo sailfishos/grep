@@ -1,0 +1,15 @@
+diff --git a/bootstrap.conf b/bootstrap.conf
+index ec48c37..50948a6 100644
+--- a/bootstrap.conf
++++ b/bootstrap.conf
+@@ -137,10 +136,7 @@ gettext    -
+ git        1.4.4
+ gzip       -
+ m4         -
+-makeinfo   -
+ tar        -
+-texi2pdf   6.1
+-wget       -
+ xz         -
+ "
+ 

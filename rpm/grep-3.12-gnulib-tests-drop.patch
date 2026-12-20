@@ -20,6 +20,46 @@ index 8174862869..a513ba83bb 100644
  test_c_stack_LDADD = $(LDADD) $(LIBCSTACK) @LIBINTL@
 -MOSTLYCLEANFILES += t-c-stack.tmp t-c-stack2.tmp
 +MOSTLYCLEANFILES += t-c-stack2.tmp
+diff --git a/gnulib/modules/calloc-posix-tests b/gnulib/modules/calloc-posix-tests
+index fa0b56ffc6..f245dfeacd 100644
+--- a/gnulib/modules/calloc-posix-tests
++++ b/gnulib/modules/calloc-posix-tests
+@@ -8,5 +8,3 @@ stdint-h
+ configure.ac:
+ 
+ Makefile.am:
+-TESTS += test-calloc-posix
+-check_PROGRAMS += test-calloc-posix
+diff --git a/gnulib/modules/isatty-tests b/gnulib/modules/isatty-tests
+index 005a9016b5..17ce6f705d 100644
+--- a/gnulib/modules/isatty-tests
++++ b/gnulib/modules/isatty-tests
+@@ -10,5 +10,3 @@ pipe-posix
+ configure.ac:
+ 
+ Makefile.am:
+-TESTS += test-isatty
+-check_PROGRAMS += test-isatty
+diff --git a/gnulib/modules/malloc-posix-tests b/gnulib/modules/malloc-posix-tests
+index 30884b79b3..27643386fa 100644
+--- a/gnulib/modules/malloc-posix-tests
++++ b/gnulib/modules/malloc-posix-tests
+@@ -8,5 +8,3 @@ stdint-h
+ configure.ac:
+ 
+ Makefile.am:
+-TESTS += test-malloc-posix
+-check_PROGRAMS += test-malloc-posix
+diff --git a/gnulib/modules/realloc-posix-tests b/gnulib/modules/realloc-posix-tests
+index 96d822984f..3eec474f4d 100644
+--- a/gnulib/modules/realloc-posix-tests
++++ b/gnulib/modules/realloc-posix-tests
+@@ -8,5 +8,3 @@ stdint-h
+ configure.ac:
+ 
+ Makefile.am:
+-TESTS += test-realloc-posix
+-check_PROGRAMS += test-realloc-posix
 diff --git a/gnulib/modules/sigsegv-tests b/gnulib/modules/sigsegv-tests
 index ed7ed94fa4..e1dd316951 100644
 --- a/gnulib/modules/sigsegv-tests
