@@ -1,14 +1,14 @@
 # Georgian translation for grep
 # Copyright (C) 2023 Free Software Foundation, Inc.
 # This file is distributed under the same license as the grep package.
-# Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2023
+# Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2023 2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.10.12\n"
+"Project-Id-Version: grep 3.11.68\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2023-04-20 18:51-0700\n"
-"PO-Revision-Date: 2023-04-21 16:25+0200\n"
+"POT-Creation-Date: 2025-04-04 14:26-0700\n"
+"PO-Revision-Date: 2025-06-13 06:26+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.6\n"
 
 #: lib/argmatch.c:145
 #, c-format
@@ -33,137 +33,135 @@ msgstr "%s გაურკვეველი არგუმენტია %s-�
 msgid "Valid arguments are:"
 msgstr "სწორი არგუმენტებია:"
 
-#: lib/c-stack.c:186
+#: lib/c-stack.c:190
 msgid "program error"
 msgstr "პროგრამის შეცდომა"
 
-#: lib/c-stack.c:187
+#: lib/c-stack.c:191
 msgid "stack overflow"
 msgstr "სტეკის გადავსება"
 
-#: lib/closeout.c:121 src/grep.c:1346
+#: lib/closeout.c:121 src/grep.c:1352
 msgid "write error"
 msgstr "ჩაწერის შეცდომა"
 
-#: lib/dfa.c:897
+#: lib/dfa.c:910
 msgid "unbalanced ["
 msgstr "დაუბალანსებელი ["
 
-#: lib/dfa.c:1018
+#: lib/dfa.c:1031
 msgid "invalid character class"
 msgstr "სიმბოლოების არასწორი კლასი"
 
-#: lib/dfa.c:1146
+#: lib/dfa.c:1159
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "სიმბოლოების კლასის სწორი სინტაქსია [[:space:]] და არა [:space:]"
 
-#: lib/dfa.c:1222
+#: lib/dfa.c:1234
 msgid "unfinished \\ escape"
 msgstr "დაუსრულებელი დასრულების სიმბოლო \\"
 
-#: lib/dfa.c:1332
+#: lib/dfa.c:1344
 msgid "? at start of expression"
 msgstr "? გამოსახულების დასაწყისში"
 
-#: lib/dfa.c:1344
+#: lib/dfa.c:1356
 msgid "* at start of expression"
 msgstr "* გამოსახულების დასაწყისში"
 
-#: lib/dfa.c:1358
+#: lib/dfa.c:1370
 msgid "+ at start of expression"
 msgstr "+ გამოსახულების დასაწყისში"
 
-#: lib/dfa.c:1413
+#: lib/dfa.c:1425
 msgid "{...} at start of expression"
 msgstr "{...} გამოსახულების დასაწყისში"
 
-#: lib/dfa.c:1416
+#: lib/dfa.c:1428
 msgid "invalid content of \\{\\}"
 msgstr "\\{\\}-ის არასწორი შემცველობა"
 
-#: lib/dfa.c:1418
+#: lib/dfa.c:1430
 msgid "regular expression too big"
 msgstr "რეგულარული გამოსახულება ძალიან დიდია"
 
-#: lib/dfa.c:1568
+#: lib/dfa.c:1580
 msgid "stray \\ before unprintable character"
 msgstr "უცხო \\ დაუბეჭდავად  სიმბოლომდე"
 
-#: lib/dfa.c:1570
+#: lib/dfa.c:1582
 msgid "stray \\ before white space"
 msgstr "უცხო \\ თეთრ გამოტოვებამდე"
 
-#: lib/dfa.c:1574
+#: lib/dfa.c:1593
 #, c-format
-msgid "stray \\ before %lc"
-msgstr "უცხო \\ %lc-მდე"
+msgid "stray \\ before %s"
+msgstr "უცხო \\ %s-მდე"
 
-#: lib/dfa.c:1575
+#: lib/dfa.c:1594 lib/dfa.c:1597
 msgid "stray \\"
 msgstr "უცხო \\"
 
-#: lib/dfa.c:1925
+#: lib/dfa.c:1948
 msgid "unbalanced ("
 msgstr "დაუბალანსებელი ("
 
-#: lib/dfa.c:2042
+#: lib/dfa.c:2065
 msgid "no syntax specified"
 msgstr "სინტაქსი მითითებული არაა"
 
-#: lib/dfa.c:2053
+#: lib/dfa.c:2076
 msgid "unbalanced )"
 msgstr "დაუბალანსებელი )"
 
-#: lib/error.c:193
+#: lib/error.c:208
 msgid "Unknown system error"
 msgstr "სისტემის უცნობი შეცდომა"
 
-#: lib/getopt.c:278
+#: lib/getopt.c:282
 #, c-format
 msgid "%s: option '%s%s' is ambiguous\n"
 msgstr "%s: პარამეტრი '%s%s' გაურკვეველია\n"
 
-#: lib/getopt.c:284
+#: lib/getopt.c:288
 #, c-format
 msgid "%s: option '%s%s' is ambiguous; possibilities:"
 msgstr "%s: პარამეტრი '%s%s' გაურკვეველია; შესაძლო ვარიანტები:"
 
-#: lib/getopt.c:319
+#: lib/getopt.c:322
 #, c-format
 msgid "%s: unrecognized option '%s%s'\n"
 msgstr "%s: უცნობი პარამეტრი '%s'%s'\n"
 
-#: lib/getopt.c:345
+#: lib/getopt.c:348
 #, c-format
 msgid "%s: option '%s%s' doesn't allow an argument\n"
 msgstr "%s: პარამეტრს \"%s%s' არგუმენტი არ სჭირდება\n"
 
-#: lib/getopt.c:360
+#: lib/getopt.c:363
 #, c-format
 msgid "%s: option '%s%s' requires an argument\n"
 msgstr "%s: პარამეტრს \"%s%s\" არგუმენტი ესაჭიროება\n"
 
-#: lib/getopt.c:621
+#: lib/getopt.c:624
 #, c-format
 msgid "%s: invalid option -- '%c'\n"
 msgstr "%s: არასწორი პარამეტრი -- '%c'\n"
 
-#: lib/getopt.c:636 lib/getopt.c:682
+#: lib/getopt.c:639 lib/getopt.c:685
 #, c-format
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: პარამეტრს ესაჭიროება არგუმენტი -- '%c'\n"
 
-#: lib/obstack.c:337 lib/obstack.c:339 lib/xalloc-die.c:34
+#: lib/obstack.c:320 lib/obstack.c:322 lib/xalloc-die.c:34
 msgid "memory exhausted"
 msgstr "მეხსიერება გადავსებულია"
 
 #: lib/openat-die.c:38
-#, c-format
 msgid "unable to record current working directory"
 msgstr "მიმდინარე საქაღალდის ჩაწერა შეუძლებელია"
 
 #: lib/openat-die.c:57
-#, c-format
 msgid "failed to return to initial working directory"
 msgstr "საწყისი საქაღალდის დაბრუნების შეცდომა"
 
@@ -434,54 +432,54 @@ msgstr "%s-ის საწყისი გვერდია: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "GNU-ის პროგრამული უზრუნველყოფის საერთო დახმარება: <%s >\n"
 
-#: src/dfasearch.c:59
+#: src/dfasearch.c:57
 #, c-format
 msgid "warning: %s"
 msgstr "გაფრთხილება: %s"
 
-#: src/grep.c:656
+#: src/grep.c:657
 msgid "(standard input)"
 msgstr "(სტანდარტული შეტანა)"
 
-#: src/grep.c:837
+#: src/grep.c:838
 msgid "invalid context length argument"
 msgstr "კონტექსტის სიგრძის არასწორი არგუმენტი"
 
-#: src/grep.c:902
+#: src/grep.c:911
 msgid "input is too large to count"
 msgstr "შეტანილი დათვლისთვის ძალიან დიდია"
 
-#: src/grep.c:1651
+#: src/grep.c:1654
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: ემთხვევა ბინარული ფაილი"
 
-#: src/grep.c:1689
+#: src/grep.c:1692
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: ყურადღებით: საქაღალდეების რეკურსიული მარყუჟი"
 
-#: src/grep.c:1909
+#: src/grep.c:1912
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: შეტანის ფაილი ასევე გამოსატანიცაა"
 
-#: src/grep.c:1971 src/grep.c:1978
+#: src/grep.c:1974 src/grep.c:1981
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
-msgstr "გამოყენება: %s {პარამეტრი]... შაბლონები [ფაილი]...\n"
+msgstr "გამოყენება: %s [პარამეტრი]... შაბლონები [ფაილი]...\n"
 
-#: src/grep.c:1973
+#: src/grep.c:1976
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "მეტი ინფორმაციისთვის სცადეთ '%s --help'\n"
 
-#: src/grep.c:1979
+#: src/grep.c:1982
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "შაბლონების ძებნა თითოეულ ფაილში.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1983
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -494,7 +492,7 @@ msgstr ""
 "\n"
 "შაბლონების არჩევანი და ინტერპრეტაცია:\n"
 
-#: src/grep.c:1985
+#: src/grep.c:1988
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -507,7 +505,7 @@ msgstr ""
 "  -G, --basic-regexp    შაბლონები მარტივ რეგულარული გამოსახულებებია\n"
 "  -P, --perl-regexp      შაბლონები პერლის რეგულარული გამოსახულებებია\n"
 
-#: src/grep.c:1991
+#: src/grep.c:1994
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -526,7 +524,7 @@ msgstr ""
 "  -x, --line-regexp                     მხოლოდ მთელი ხაზების დამთხვევის შემთხვევაში\n"
 "  -z, --null-data                         თუ მონაცემები ნულოვანი ბაიტით მთავრდება და არა ახალი ხაზით.\n"
 
-#: src/grep.c:1999
+#: src/grep.c:2002
 #, c-format
 msgid ""
 "\n"
@@ -543,7 +541,7 @@ msgstr ""
 "  -V, --version             ვერსიის ინფორმაციის ჩვენება და გასვლა\n"
 "   --help                      ამ დახმარების ჩვენება და გასვლა\n"
 
-#: src/grep.c:2006
+#: src/grep.c:2009
 #, c-format
 msgid ""
 "\n"
@@ -566,7 +564,7 @@ msgstr ""
 "  -h, --no-filename              გამოტანილი ხაზების დასაწყისში ფაილის სახელის არ მითითება\n"
 "      --label=ჭდე                 სტანდარტული შეყვანის ფაილის სახელის პრეფიქსად ჭდის გამოყენება\n"
 
-#: src/grep.c:2017
+#: src/grep.c:2020
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -581,7 +579,7 @@ msgstr ""
 "                  ტიპი შეიძლება იყოს \"binary\", \"text\" ან \"without-match\"\n"
 "  -a, --text                         იგივე, რაც --binary-files=text\n"
 
-#: src/grep.c:2024
+#: src/grep.c:2027
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -600,7 +598,7 @@ msgstr ""
 "  -r, --recursive                        იგივე, რაც --directories=recurse\n"
 "  -R, --dereference-recursive  იგივე, ოღონდ სიმბმულების მიყოლა\n"
 
-#: src/grep.c:2033
+#: src/grep.c:2036
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -613,7 +611,7 @@ msgstr ""
 "      --exclude-from=ფაილი    იმ ფაილების გამოტოვება, რომლის სახელიც ფაილში აღწერილ ერთერთ შაბლონს ემთხვევა.\n"
 "      --exclude-dir=შაბლონი   იმ საქაღალდეების გამოტოვება, რომლებიც შაბლონს ემთხვევა\n"
 
-#: src/grep.c:2040
+#: src/grep.c:2043
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -628,7 +626,7 @@ msgstr ""
 "  -T, --initial-tab  საჭიროების შემთხვევაში სტრიქონების ჰარეებით შევსება\n"
 "  -Z, --null      ფაილის სახელის შემდეგ ნულოვანი ბაიტის დასმა\n"
 
-#: src/grep.c:2046
+#: src/grep.c:2049
 #, c-format
 msgid ""
 "\n"
@@ -643,7 +641,7 @@ msgstr ""
 "  -A, --after-context=რიცხვი   კონტექსტის შემდეგ მითითებული რაოდენობის ხაზების ჩასმა\n"
 "  -C, --context=რიცხვი   კონტექსტის მითითებული რაოდენობის რიცხვის გამოტანა\n"
 
-#: src/grep.c:2053
+#: src/grep.c:2056
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -664,51 +662,45 @@ msgstr ""
 "  -U, --binary                  არ მოაცილო CR სიმბოლო EOL-ის შემდეგ (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2062
+#: src/grep.c:2065
 #, c-format
 msgid ""
-"When FILE is '-', read standard input.  With no FILE, read '.' if\n"
-"recursive, '-' otherwise.  With fewer than two FILEs, assume -h.\n"
-"Exit status is 0 if any line is selected, 1 otherwise;\n"
-"if any error occurs and -q is not given, the exit status is 2.\n"
+"When FILE is '-', read standard input.  If no FILE is given, read standard\n"
+"input, but with -r, recursively search the working directory instead.  With\n"
+"fewer than two FILEs, assume -h.  Exit status is 0 if any line is selected,\n"
+"1 otherwise; if any error occurs and -q is not given, the exit status is 2.\n"
 msgstr ""
-"როცა ფაილი წარმოადგენს '-'-ს, კითხვა სტანდარტული შეტანით ხდება. ფაილის გარეშე წაიკითხება '.\"\n"
-"თუ რეკურსიულია, თუარადა -.  2 ფაილზე ნაკლების შემთხვევაში იგულისხმება \"-h\".\n"
-"გამოსვლის სტატუსი უდრის 0-ს, თუ 1 ხაზი მაინცაა არჩეული, წინააღმდეგ შემთხვევაში კი 1-ს;\n"
-"თუ მოხდა რამე შეცდომა და -q მითითებული არაა, გამოსვლის სტატუსი 2-ის ტოლი იქნება.\n"
-"\n"
+"როცა ფაილი არის '-', წაკითხვა სტანდარტული შეყვანიდან მოხდება. თუ ფაილი მითითებული არაა,\n"
+"მოხდება სტანდარტული შეყვანის წაკითხვა, მაგრამ პარამეტრით -r სამუშაო საქაღალდეში მოხდება ძებნა.\n"
+"თუ მითითებულია ორზე ნაკლები ფაილი, ჩაითვლება, რომ ასევე მითითებულია -h. გასვლის სტატუსია 0, თუ\n"
+"მოხდება ხაზის არჩევა, არადა 1. თუ მოხდება შეცდომა და -q მითითებული არაა, გასვლის სტატუსი 2-ის ტოლი იქნება.\n"
 
-#: src/grep.c:2104
+#: src/grep.c:2108
 msgid "conflicting matchers specified"
 msgstr "მითითებულია ურთიერთსაწინააღმდეგო დამთხვევები"
 
-#: src/grep.c:2111
+#: src/grep.c:2115
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "--disable-perl-regexp-ით აშენებულ გამშვებ ფაილს Perl-ის გამოსახულებების მხარდაჭერა არ გააჩნია"
 
-#: src/grep.c:2113
+#: src/grep.c:2117
 #, c-format
 msgid "invalid matcher %s"
 msgstr "%s არასწორი პირობაა"
 
-#: src/grep.c:2534
+#: src/grep.c:2539
 msgid "unknown devices method"
 msgstr "უცნობი მოწყობილობების მეთოდი"
-
-#: src/grep.c:2576
-#, c-format
-msgid "warning: --unix-byte-offsets (-u) is obsolete"
-msgstr "გაფრთხილება: --unix-byte-offsets (-u) მოძველებულია"
 
 #: src/grep.c:2688
 msgid "invalid max count"
 msgstr "არასწორი უდიდესი რიცხვი"
 
-#: src/grep.c:2746
+#: src/grep.c:2745
 msgid "unknown binary-files type"
 msgstr "მანქანური ფაილის არასწორი ფორმატი"
 
-#: src/grep.c:2831
+#: src/grep.c:2830
 msgid ""
 "Written by Mike Haertel and others; see\n"
 "<https://git.savannah.gnu.org/cgit/grep.git/tree/AUTHORS>."
@@ -721,7 +713,7 @@ msgstr ""
 msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
 msgstr "გაფრთხილება: GREP_COLOR='%s' მოძველებულია; გამოიყენეთ GREP_COLORS='mt=%s'"
 
-#: src/pcresearch.c:83
+#: src/pcresearch.c:89
 #, c-format
 msgid ""
 "\n"
@@ -730,56 +722,60 @@ msgstr ""
 "\n"
 "grep -P იყენებს PCRE2 %s\n"
 
-#: src/pcresearch.c:165
+#: src/pcresearch.c:167
 msgid "-P supports only unibyte locales on this platform"
 msgstr "-P -ს ამ პლატფორმაზე მხოლოდ ერთბაიტიანი ენების მხარდაჭერა გააჩნია"
 
-#: src/pcresearch.c:167
+#: src/pcresearch.c:169
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "-P -ს მხოლოდ ერთბაიტიანი და UTF-8 ენების მხარდაჭერა გააჩნია"
 
-#: src/pcresearch.c:191
+#: src/pcresearch.c:192
 msgid "the -P option only supports a single pattern"
 msgstr "-P-ს მხოლოდ ერთი შაბლონის მხარდაჭერა გააჩნია"
 
-#: src/pcresearch.c:285
+#: src/pcresearch.c:288
 msgid "exceeded PCRE's line length limit"
 msgstr "გადაჭარბებულია PCRE-ის ხაზის სიგრძის ლიმიტი"
 
-#: src/pcresearch.c:363
+#: src/pcresearch.c:366
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: მეხსიერება გადავსებულია"
 
-#: src/pcresearch.c:366
+#: src/pcresearch.c:369
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: PCRE JIT stack-ი გახარჯულია"
 
-#: src/pcresearch.c:370
+#: src/pcresearch.c:373
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: PCRE-ის უკუდევნების ლიმიტი გადაჭარბებულია"
 
-#: src/pcresearch.c:375
+#: src/pcresearch.c:378
 #, c-format
 msgid "%s: exceeded PCRE's nested backtracking limit"
 msgstr "%s: PCRE-ის ჩალაგებული უკუდევნების ლიმიტი გადაჭარბებულია"
 
-#: src/pcresearch.c:379
+#: src/pcresearch.c:382
 #, c-format
 msgid "%s: PCRE detected recurse loop"
 msgstr "%s : PCRE-მ რეკურსიული მარყუჟი აღმოაჩინა"
 
-#: src/pcresearch.c:384
+#: src/pcresearch.c:387
 #, c-format
 msgid "%s: exceeded PCRE's heap limit"
 msgstr "%s: PCRE-ის გამოყოფილი მეხსიერების ლიმიტი გადაჭარბებულია"
 
-#: src/pcresearch.c:393
+#: src/pcresearch.c:396
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: PCRE-ის შიდა შეცდომა: %d"
+
+#, c-format
+#~ msgid "warning: --unix-byte-offsets (-u) is obsolete"
+#~ msgstr "გაფრთხილება: --unix-byte-offsets (-u) მოძველებულია"
 
 #~ msgid ""
 #~ "\n"

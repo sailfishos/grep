@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the grep package.
 # Sami J. Laine <sami.laine@iki.fi>, 2002.
 # Jorma Karvonen <karvonen.jorma@gmail.com>, 2007-2016, 2018.
-# Lauri Nurmi <lanurmi@iki.fi>, 2019-2022.
+# Lauri Nurmi <lanurmi@iki.fi>, 2019-2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: grep 3.7.98\n"
+"Project-Id-Version: grep 3.11.68\n"
 "Report-Msgid-Bugs-To: bug-grep@gnu.org\n"
-"POT-Creation-Date: 2022-07-02 14:59-0700\n"
-"PO-Revision-Date: 2022-07-03 21:37+0300\n"
+"POT-Creation-Date: 2025-04-04 14:26-0700\n"
+"PO-Revision-Date: 2025-04-07 09:50+0300\n"
 "Last-Translator: Lauri Nurmi <lanurmi@iki.fi>\n"
 "Language-Team: Finnish <translation-team-fi@lists.sourceforge.net>\n"
 "Language: fi\n"
@@ -19,157 +19,155 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.5\n"
 
-#: lib/argmatch.c:147
+#: lib/argmatch.c:145
 #, c-format
 msgid "invalid argument %s for %s"
 msgstr "virheellinen argumentti %s kohteelle %s"
 
-#: lib/argmatch.c:148
+#: lib/argmatch.c:146
 #, c-format
 msgid "ambiguous argument %s for %s"
 msgstr "monimerkityksellinen argumentti %s kohteelle %s"
 
-#: lib/argmatch.c:167 lib/argmatch.h:238
+#: lib/argmatch.c:165 lib/argmatch.h:242
 msgid "Valid arguments are:"
 msgstr "Kelvolliset argumentit ovat:"
 
-#: lib/c-stack.c:187
+#: lib/c-stack.c:190
 msgid "program error"
 msgstr "ohjelmavirhe"
 
-#: lib/c-stack.c:188
+#: lib/c-stack.c:191
 msgid "stack overflow"
 msgstr "pinon ylivuoto"
 
-#: lib/closeout.c:122 src/grep.c:1346
+#: lib/closeout.c:121 src/grep.c:1352
 msgid "write error"
 msgstr "kirjoitusvirhe"
 
-#: lib/dfa.c:894
+#: lib/dfa.c:910
 msgid "unbalanced ["
 msgstr "pariton ["
 
-#: lib/dfa.c:1015
+#: lib/dfa.c:1031
 msgid "invalid character class"
 msgstr "virheellinen merkkiluokka"
 
-#: lib/dfa.c:1143
+#: lib/dfa.c:1159
 msgid "character class syntax is [[:space:]], not [:space:]"
 msgstr "merkkiluokkasyntaksi on [[:space:]], ei [:space:]"
 
-#: lib/dfa.c:1209
+#: lib/dfa.c:1234
 msgid "unfinished \\ escape"
 msgstr "keskeneräinen \\-ohjaussarja"
 
-#: lib/dfa.c:1319
+#: lib/dfa.c:1344
 msgid "? at start of expression"
 msgstr "? lausekkeen alussa"
 
-#: lib/dfa.c:1331
+#: lib/dfa.c:1356
 msgid "* at start of expression"
 msgstr "* lausekkeen alussa"
 
-#: lib/dfa.c:1345
+#: lib/dfa.c:1370
 msgid "+ at start of expression"
 msgstr "+ lausekkeen alussa"
 
-#: lib/dfa.c:1400
+#: lib/dfa.c:1425
 msgid "{...} at start of expression"
-msgstr "? lausekkeen alussa"
+msgstr "{...} lausekkeen alussa"
 
-#: lib/dfa.c:1403
+#: lib/dfa.c:1428
 msgid "invalid content of \\{\\}"
 msgstr "virheellinen \\{\\}:n sisältö"
 
-#: lib/dfa.c:1405
+#: lib/dfa.c:1430
 msgid "regular expression too big"
 msgstr "säännöllinen lauseke on liian suuri"
 
-#: lib/dfa.c:1555
+#: lib/dfa.c:1580
 msgid "stray \\ before unprintable character"
 msgstr "harhautunut \\ ennen ei-tulostuvaa merkkiä"
 
-#: lib/dfa.c:1557
+#: lib/dfa.c:1582
 msgid "stray \\ before white space"
 msgstr "harhautunut \\ ennen tyhjettä"
 
-#: lib/dfa.c:1561
+#: lib/dfa.c:1593
 #, c-format
-msgid "stray \\ before %lc"
-msgstr "harhautunut \\ ennen merkkiä %lc"
+msgid "stray \\ before %s"
+msgstr "harhautunut \\ ennen merkkiä %s"
 
-#: lib/dfa.c:1562
+#: lib/dfa.c:1594 lib/dfa.c:1597
 msgid "stray \\"
 msgstr "harhautunut \\"
 
-#: lib/dfa.c:1917
+#: lib/dfa.c:1948
 msgid "unbalanced ("
 msgstr "pariton ("
 
-#: lib/dfa.c:2034
+#: lib/dfa.c:2065
 msgid "no syntax specified"
 msgstr "syntaksia ei ole määritelty"
 
-#: lib/dfa.c:2045
+#: lib/dfa.c:2076
 msgid "unbalanced )"
 msgstr "pariton )"
 
-#: lib/error.c:195
+#: lib/error.c:208
 msgid "Unknown system error"
 msgstr "Tuntematon järjestelmävirhe"
 
-#: lib/getopt.c:278
+#: lib/getopt.c:282
 #, c-format
 msgid "%s: option '%s%s' is ambiguous\n"
 msgstr "%s: valitsin ”%s%s” on moniselitteinen\n"
 
-#: lib/getopt.c:284
+#: lib/getopt.c:288
 #, c-format
 msgid "%s: option '%s%s' is ambiguous; possibilities:"
 msgstr "%s: valitsin ”%s%s” on moniselitteinen; vaihtoehdot:"
 
-#: lib/getopt.c:319
+#: lib/getopt.c:322
 #, c-format
 msgid "%s: unrecognized option '%s%s'\n"
 msgstr "%s: tunnistamaton valitsin ”%s%s”\n"
 
-#: lib/getopt.c:345
+#: lib/getopt.c:348
 #, c-format
 msgid "%s: option '%s%s' doesn't allow an argument\n"
 msgstr "%s: valitsin ”%s%s” ei salli argumenttia\n"
 
-#: lib/getopt.c:360
+#: lib/getopt.c:363
 #, c-format
 msgid "%s: option '%s%s' requires an argument\n"
 msgstr "%s: valitsin ”%s%s” vaatii argumentin\n"
 
-#: lib/getopt.c:621
+#: lib/getopt.c:624
 #, c-format
 msgid "%s: invalid option -- '%c'\n"
 msgstr "%s: virheellinen valitsin -- ”%c”\n"
 
-#: lib/getopt.c:636 lib/getopt.c:682
+#: lib/getopt.c:639 lib/getopt.c:685
 #, c-format
 msgid "%s: option requires an argument -- '%c'\n"
 msgstr "%s: valitsin vaatii argumentin -- ”%c”\n"
 
-#: lib/obstack.c:337 lib/obstack.c:339 lib/xalloc-die.c:34
+#: lib/obstack.c:320 lib/obstack.c:322 lib/xalloc-die.c:34
 msgid "memory exhausted"
 msgstr "muisti loppui"
 
 #: lib/openat-die.c:38
-#, c-format
 msgid "unable to record current working directory"
 msgstr "nykyisen työhakemiston kirjaaminen ei onnistu"
 
 #: lib/openat-die.c:57
-#, c-format
 msgid "failed to return to initial working directory"
 msgstr "palaaminen alkuperäiseen työhakemistoon epäonnistui"
 
-#: lib/xbinary-io.c:37
+#: lib/xbinary-io.c:36
 #, c-format
 msgid "failed to set file descriptor text/binary mode"
 msgstr "tiedostokahvan teksti-/binääritilan asettaminen epäonnistui"
@@ -195,11 +193,11 @@ msgstr "tiedostokahvan teksti-/binääritilan asettaminen epäonnistui"
 #. If you don't know what to put here, please see
 #. <https://en.wikipedia.org/wiki/Quotation_marks_in_other_languages>
 #. and use glyphs suitable for your language.
-#: lib/quotearg.c:355
+#: lib/quotearg.c:354
 msgid "`"
 msgstr "”"
 
-#: lib/quotearg.c:356
+#: lib/quotearg.c:355
 msgid "'"
 msgstr "”"
 
@@ -436,54 +434,54 @@ msgstr "%s -kotisivu: <%s>\n"
 msgid "General help using GNU software: <%s>\n"
 msgstr "Yleisohjeita GNU-ohjelmistojen käyttöön: <%s>\n"
 
-#: src/dfasearch.c:59
+#: src/dfasearch.c:57
 #, c-format
 msgid "warning: %s"
 msgstr "varoitus: %s"
 
-#: src/grep.c:656
+#: src/grep.c:657
 msgid "(standard input)"
 msgstr "(vakiosyöte)"
 
-#: src/grep.c:837
+#: src/grep.c:838
 msgid "invalid context length argument"
 msgstr "virheellinen kontekstin pituusargumentti"
 
-#: src/grep.c:902
+#: src/grep.c:911
 msgid "input is too large to count"
 msgstr "syöte on liian suuri laskettavaksi"
 
-#: src/grep.c:1651
+#: src/grep.c:1654
 #, c-format
 msgid "%s: binary file matches"
 msgstr "%s: binääritiedosto täsmää"
 
-#: src/grep.c:1689
+#: src/grep.c:1692
 #, c-format
 msgid "%s: warning: recursive directory loop"
 msgstr "%s: varoitus: rekursiivinen hakemistosilmukka"
 
-#: src/grep.c:1909
+#: src/grep.c:1912
 #, c-format
 msgid "%s: input file is also the output"
 msgstr "%s: syötetiedosto on myös tuotostiedosto"
 
-#: src/grep.c:1971 src/grep.c:1978
+#: src/grep.c:1974 src/grep.c:1981
 #, c-format
 msgid "Usage: %s [OPTION]... PATTERNS [FILE]...\n"
 msgstr "Käyttö: %s [VALITSIN]... HAHMOT [TIEDOSTO]...\n"
 
-#: src/grep.c:1973
+#: src/grep.c:1976
 #, c-format
 msgid "Try '%s --help' for more information.\n"
 msgstr "Komento ”%s --help” antaa lisää tietoa.\n"
 
-#: src/grep.c:1979
+#: src/grep.c:1982
 #, c-format
 msgid "Search for PATTERNS in each FILE.\n"
 msgstr "Hae HAHMOja kustakin TIEDOSTOsta.\n"
 
-#: src/grep.c:1980
+#: src/grep.c:1983
 #, c-format
 msgid ""
 "Example: %s -i 'hello world' menu.h main.c\n"
@@ -497,7 +495,7 @@ msgstr ""
 "\n"
 "Hahmojen valinta ja tulkinta:\n"
 
-#: src/grep.c:1985
+#: src/grep.c:1988
 #, c-format
 msgid ""
 "  -E, --extended-regexp     PATTERNS are extended regular expressions\n"
@@ -513,7 +511,7 @@ msgstr ""
 "  -P, --perl-regexp         HAHMOT ovat Perl-tyyppisiä säännöllisiä\n"
 "                              lausekkeita\n"
 
-#: src/grep.c:1991
+#: src/grep.c:1994
 #, c-format
 msgid ""
 "  -e, --regexp=PATTERNS     use PATTERNS for matching\n"
@@ -532,7 +530,7 @@ msgstr ""
 "  -x, --line-regexp         täsmää vain kokonaisiin riveihin\n"
 "  -z, --null-data           datarivi päättyy 0-tavuun, ei rivinvaihtoon\n"
 
-#: src/grep.c:1999
+#: src/grep.c:2002
 #, c-format
 msgid ""
 "\n"
@@ -549,7 +547,7 @@ msgstr ""
 "  -V, --version             näytä versiotiedot ja poistu\n"
 "      --help                näytä tämä ohje ja poistu\n"
 
-#: src/grep.c:2006
+#: src/grep.c:2009
 #, c-format
 msgid ""
 "\n"
@@ -572,7 +570,7 @@ msgstr ""
 "  -h, --no-filename         vaienna tiedostonimet tulosteesta\n"
 "      --label=NIMIÖ         tulosta NIMIÖ tiedostonimenä vakiosyötteelle\n"
 
-#: src/grep.c:2017
+#: src/grep.c:2020
 #, c-format
 msgid ""
 "  -o, --only-matching       show only nonempty parts of lines that match\n"
@@ -587,7 +585,7 @@ msgstr ""
 "                            TYYPPI on ”binary”, ”text”, tai ”without-match”\n"
 "  -a, --text                sama kuin --binary-files=text\n"
 
-#: src/grep.c:2024
+#: src/grep.c:2027
 #, c-format
 msgid ""
 "  -I                        equivalent to --binary-files=without-match\n"
@@ -606,7 +604,7 @@ msgstr ""
 "  -r, --recursive           sama kuin --directories=recurse\n"
 "  -R, --dereference-recursive  samoin, mutta seuraa kaikkia symlinkkejä\n"
 
-#: src/grep.c:2033
+#: src/grep.c:2036
 #, c-format
 msgid ""
 "      --include=GLOB        search only files that match GLOB (a file pattern)\n"
@@ -621,7 +619,7 @@ msgstr ""
 "                              täsmäävät tiedostot\n"
 "      --exclude-dir=GLOB    ohita GLOBiin täsmäävät hakemistot\n"
 
-#: src/grep.c:2040
+#: src/grep.c:2043
 #, c-format
 msgid ""
 "  -L, --files-without-match  print only names of FILEs with no selected lines\n"
@@ -636,7 +634,7 @@ msgstr ""
 "  -T, --initial-tab         kohdista sarkaimet (jos tarpeellista)\n"
 "  -Z, --null                tulosta 0-tavu TIEDOSTOnimen jälkeen\n"
 
-#: src/grep.c:2046
+#: src/grep.c:2049
 #, c-format
 msgid ""
 "\n"
@@ -651,7 +649,7 @@ msgstr ""
 "  -A, --after-context=N     tulosta N riviä seuraavaa kontekstia\n"
 "  -C, --context=N           tulosta N riviä tulostekonteksia\n"
 
-#: src/grep.c:2053
+#: src/grep.c:2056
 #, c-format
 msgid ""
 "  -NUM                      same as --context=NUM\n"
@@ -675,114 +673,125 @@ msgstr ""
 "  -U, --binary              jätä CR-merkit rivien loppuun (MSDOS/Windows)\n"
 "\n"
 
-#: src/grep.c:2062
+#: src/grep.c:2065
 #, c-format
 msgid ""
-"When FILE is '-', read standard input.  With no FILE, read '.' if\n"
-"recursive, '-' otherwise.  With fewer than two FILEs, assume -h.\n"
-"Exit status is 0 if any line is selected, 1 otherwise;\n"
-"if any error occurs and -q is not given, the exit status is 2.\n"
+"When FILE is '-', read standard input.  If no FILE is given, read standard\n"
+"input, but with -r, recursively search the working directory instead.  With\n"
+"fewer than two FILEs, assume -h.  Exit status is 0 if any line is selected,\n"
+"1 otherwise; if any error occurs and -q is not given, the exit status is 2.\n"
 msgstr ""
-"Kun TIEDOSTO on ”-”, lue vakiosyötettä. Ilman TIEDOSTOa lue ”.” jos\n"
-"haetaan rekursiivisesti, muuten ”-” . Jos alle kaksi TIEDOSTOa\n"
-"on annettu, oleta valitsin -h.\n"
-"Paluuarvo on 0, jos mikä tahansa rivi valitaan, muuten 1; jos\n"
-"tapahtuu mikä tahansa virhe ja -q on antamatta, paluuarvo on 2.\n"
+"Kun TIEDOSTO on ”-”, lue vakiosyötettä. Ilman TIEDOSTOa lue vakiosyötettä,\n"
+"paitsi -r:n kanssa haetaan rekursiivisesti työhakemistosta. Jos alle kaksi\n"
+"TIEDOSTOa on annettu, oletetaan valitsin -h. Paluuarvo on 0, jos yksikin\n"
+"rivi valitaan, muuten 1; jos tapahtuu mikä tahansa virhe ja -q on antamatta,\n"
+"paluuarvo on 2.\n"
 
-#: src/grep.c:2104
+#: src/grep.c:2108
 msgid "conflicting matchers specified"
 msgstr "määritelty ristiriitaiset täsmäimet"
 
-#: src/grep.c:2111
+#: src/grep.c:2115
 msgid "Perl matching not supported in a --disable-perl-regexp build"
 msgstr "Perl-täsmäystä ei tueta --disable-perl-regexp -valitsimellisessa käännöksessä"
 
-#: src/grep.c:2113
+#: src/grep.c:2117
 #, c-format
 msgid "invalid matcher %s"
 msgstr "virheellinen täsmäin %s"
 
-#: src/grep.c:2534
+#: src/grep.c:2539
 msgid "unknown devices method"
 msgstr "tuntematon laitteiden käsittelytapa"
-
-#: src/grep.c:2576
-#, c-format
-msgid "warning: --unix-byte-offsets (-u) is obsolete"
-msgstr "varoitus: --unix-byte-offsets (-u) on vanhentunut"
 
 #: src/grep.c:2688
 msgid "invalid max count"
 msgstr "virheellinen enimmäismäärä"
 
-#: src/grep.c:2746
+#: src/grep.c:2745
 msgid "unknown binary-files type"
 msgstr "tuntematon binääritiedostojen tyyppi"
 
-#: src/grep.c:2831
+#: src/grep.c:2830
 msgid ""
 "Written by Mike Haertel and others; see\n"
-"<https://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+"<https://git.savannah.gnu.org/cgit/grep.git/tree/AUTHORS>."
 msgstr ""
 "Kirjoittaneet Mike Haertel ja muut; ks.\n"
-"<http://git.sv.gnu.org/cgit/grep.git/tree/AUTHORS>."
+"<http://git.savannah.gnu.org/cgit/grep.git/tree/AUTHORS>."
 
-#: src/grep.c:2934
+#: src/grep.c:2937
 #, c-format
 msgid "warning: GREP_COLOR='%s' is deprecated; use GREP_COLORS='mt=%s'"
 msgstr "varoitus: GREP_COLOR='%s' on vanhentunut; käytä GREP_COLORS='mt=%s'"
 
-#: src/pcresearch.c:148
+#: src/pcresearch.c:89
+#, c-format
+msgid ""
+"\n"
+"grep -P uses PCRE2 %s\n"
+msgstr ""
+"\n"
+"grep -P käyttää PCRE2 %s:ta\n"
+
+#: src/pcresearch.c:167
+msgid "-P supports only unibyte locales on this platform"
+msgstr "-P tukee vain yksitavu-maa-asetustoja tällä alustalla"
+
+#: src/pcresearch.c:169
 msgid "-P supports only unibyte and UTF-8 locales"
 msgstr "-P tukee vain yksitavu- ja UTF-8-maa-asetustoja"
 
-#: src/pcresearch.c:162
+#: src/pcresearch.c:192
 msgid "the -P option only supports a single pattern"
 msgstr "valitsin -P tukee vain yhtä hahmoa"
 
-#: src/pcresearch.c:215
-#, c-format
-msgid "JIT internal error: %d"
-msgstr "JIT:n sisäinen virhe: %d"
-
-#: src/pcresearch.c:252
+#: src/pcresearch.c:288
 msgid "exceeded PCRE's line length limit"
 msgstr "ylitettiin PCRE:n rivipituusraja"
 
-#: src/pcresearch.c:330
+#: src/pcresearch.c:366
 #, c-format
 msgid "%s: memory exhausted"
 msgstr "%s: muisti loppui"
 
-#: src/pcresearch.c:333
+#: src/pcresearch.c:369
 #, c-format
 msgid "%s: exhausted PCRE JIT stack"
 msgstr "%s: PCRE JIT -pino täyttyi"
 
-#: src/pcresearch.c:337
+#: src/pcresearch.c:373
 #, c-format
 msgid "%s: exceeded PCRE's backtracking limit"
 msgstr "%s: ylitettiin PCRE:n paluujäljitysraja"
 
-#: src/pcresearch.c:342
+#: src/pcresearch.c:378
 #, c-format
 msgid "%s: exceeded PCRE's nested backtracking limit"
 msgstr "%s: ylitettiin PCRE:n sisäkkäinen paluujäljitysraja"
 
-#: src/pcresearch.c:346
+#: src/pcresearch.c:382
 #, c-format
 msgid "%s: PCRE detected recurse loop"
 msgstr "%s: PCRE havaitsi rekursiosilmukan"
 
-#: src/pcresearch.c:351
+#: src/pcresearch.c:387
 #, c-format
 msgid "%s: exceeded PCRE's heap limit"
 msgstr "%s: ylitettiin PCRE:n kekoraja"
 
-#: src/pcresearch.c:360
+#: src/pcresearch.c:396
 #, c-format
 msgid "%s: internal PCRE error: %d"
 msgstr "%s: sisäinen PCRE-virhe: %d"
+
+#, c-format
+#~ msgid "warning: --unix-byte-offsets (-u) is obsolete"
+#~ msgstr "varoitus: --unix-byte-offsets (-u) on vanhentunut"
+
+#, c-format
+#~ msgid "JIT internal error: %d"
+#~ msgstr "JIT:n sisäinen virhe: %d"
 
 #~ msgid "failed to allocate memory for the PCRE JIT stack"
 #~ msgstr "muistin varaaminen PCRE JIT -pinolle epäonnistui"
